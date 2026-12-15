@@ -109,4 +109,4 @@
 
 **CERTIFICATIONS**
 
-🏆 **OCI 2025 – DevOps Professional | Generative
+🏆 **OCI 2025 – DevOps Professional
