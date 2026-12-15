@@ -108,5 +108,3 @@
 🎓 **MBA in Web Software Development**
 
 **CERTIFICATIONS**
-
-🏆 **OCI
