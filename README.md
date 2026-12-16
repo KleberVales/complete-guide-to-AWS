@@ -102,4 +102,4 @@
 
 **Java & Spring Software Engineer**
 
-`DevOps` | `Cloud` | `Generative AI` |
+`DevOps` | `Cloud` | `Generative
