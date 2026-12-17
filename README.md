@@ -98,4 +98,4 @@
 ### Kleber Vales
 
 📧 Email: klebervales.dev@gmail.com  
-🔗 LinkedIn: [linkedin.com/in/kleber-vales](https://www
+🔗 LinkedIn: [linkedin.com/in/kleber-vales]
