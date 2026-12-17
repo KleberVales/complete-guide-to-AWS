@@ -102,4 +102,3 @@
 
 **Java & Spring Software Engineer**
 
-`DevOps` | 
